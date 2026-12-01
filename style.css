@@ -1,0 +1,153 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #4535d3;
+    color: white;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.navbar {
+    background: rgba(107, 133, 205, 0.95);
+    border-bottom: 1px solid #202b3b;
+}
+
+.navbar-brand {
+    font-size: 28px;
+    color: #00e5ff !important;
+}
+
+.nav-link {
+    margin-left: 20px;
+    transition: .3s;
+}
+
+.nav-link:hover {
+    color: #00e5ff !important;
+}
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    background: radial-gradient(circle at 80% 40%,
+        #eceeef, #5658e3 55%);
+    padding-top: 80px;
+}
+
+.letter-spacing {
+    letter-spacing: 5px;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 7vw, 85px);
+    font-weight: 900;
+    margin: 15px 0;
+}
+
+.hero h2 {
+    color: #00e5ff;
+    font-size: clamp(25px, 4vw, 45px);
+}
+
+.hero-text {
+    color: #aab4c5;
+    max-width: 600px;
+    margin: 25px 0;
+    line-height: 1.8;
+}
+
+.btn-info {
+    background: #ffb700;
+    border-color: #00e5ff;
+    color: #080b14;
+    font-weight: bold;
+}
+
+.section {
+    padding: 100px 0;
+}
+
+.section h2 {
+    font-size: 40px;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+.section h2 span {
+    color: #00e5ff;
+}
+
+.section p {
+    color: #aab4c5;
+    line-height: 1.9;
+    max-width: 850px;
+}
+
+.dark-section {
+    background: #0d1422;
+}
+
+.skill {
+    padding: 25px;
+    text-align: center;
+    background: #151f30;
+    border: 1px solid #26374c;
+    border-radius: 12px;
+    transition: .3s;
+}
+
+.skill:hover {
+    border-color: #00e5ff;
+    transform: translateY(-5px);
+    color: #00e5ff;
+}
+
+.project-card {
+    background: #151f30;
+    border: 1px solid #26374c;
+    border-radius: 15px;
+    padding: 30px;
+    height: 100%;
+    transition: .3s;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+    border-color: #00e5ff;
+}
+
+.project-card p {
+    margin: 15px 0;
+}
+
+.project-card span {
+    color: #00e5ff;
+    font-size: 13px;
+}
+
+footer {
+    padding: 25px;
+    text-align: center;
+    background: #060910;
+    color: #8994a5;
+}
+
+@media(max-width: 768px) {
+    .hero {
+        text-align: center;
+    }
+
+    .hero-text {
+        margin: 25px auto;
+    }
+
+    .section {
+        padding: 70px 20px;
+    }
+}
